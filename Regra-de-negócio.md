@@ -1,29 +1,22 @@
 ### Regra de negócio - RN1
-Para logar no sistema é necessario possuir login e senha
+Para logar no sistema é necessário possuir login e senha
 
 
 ***
 
 ### Regra de negócio - RN2
 
-Para cadastrar um novo usuário é necessário deverá estar logado e ser autenticado com token
+Para cadastrar um novo usuário é necessário ser autenticado com token e não é permitido o uso de e-mails duplicados.
+
 
 
 ***
 
-
 Regra de negócio - RN3
-Para cadastrar um usuário é necessário estar logado e o e-mail do novo usuario não poderá estar 
-vinculado a um usuário existente
+Para o cadastrado de um cliente é necessário ser autenticado com token, poderá ser um cliente PF ou JR e só poderá ter um vínculo por CPF/CNPJ.
 
 
 ***
 
 Regra de negócio - RN4
-Poderá ser cadastrado usuário é necessário estar logado e pode-se cadastrar usuário PF ou JR e só pode ter um vinculo por CPF/CNPJ
-
-
-***
-
-Regra de negócio - RN5
 Para cadastrar um projeto é necessário estar logado, possuir um cliente cadastrado além de setar se o projeto está pago e oo status atual dele.
